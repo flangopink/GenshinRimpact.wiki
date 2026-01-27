@@ -1,6 +1,9 @@
-[Home](Home) | Modding guide: [Making your own Rimpact addons](Making-your-own-Rimpact-addons)
+### [Home](Home)
 
-Genshin Impact:
+### [Making your own Rimpact addons](Making-your-own-Rimpact-addons)
+***
+Rimpact character packs:
+* Genshin Impact:
    [Mondstadt](Genshin-Impact-Abilities#Mondstadt)
  | [Liyue](Genshin-Impact-Abilities#Liyue)
  | [Inazuma](Genshin-Impact-Abilities#Inazuma)
@@ -10,7 +13,7 @@ Genshin Impact:
  | [Nod-Krai](Genshin-Impact-Abilities#Nod-Krai)
  | [Snezhnaya](Genshin-Impact-Abilities#Snezhnaya)
 
-Honkai Star Rail:
+* Honkai Star Rail:
    [Astral Express](Honkai-Star-Rail-Abilities#Astral-Express)
  | [Herta Space Station](Honkai-Star-Rail-Abilities#Herta-Space-Station)
  | [Jarilo-VI](Honkai-Star-Rail-Abilities#Jarilo-VI)
