@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](Home) | Modding guide: [Making your own Rimpact addons](Making-your-own-Rimpact-addons)
 
 Genshin Impact:
    [Mondstadt](Genshin-Impact-Abilities#Mondstadt)
