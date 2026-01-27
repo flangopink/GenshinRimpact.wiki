@@ -1,7 +1,7 @@
 # Mondstadt
 (and factionless characters)
 
-### Amber
+## Amber
 
 ## Barbara
 
