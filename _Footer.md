@@ -1,4 +1,4 @@
-### [Home](Home)
+### [Home page](Home)
 
 ### [Making your own Rimpact addons](Making-your-own-Rimpact-addons)
 ***
