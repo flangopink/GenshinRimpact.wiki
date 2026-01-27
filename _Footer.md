@@ -1,6 +1,6 @@
 [Home](Home)
 
-Genshin:
+Genshin Impact:
    [Mondstadt](Genshin-Impact-Abilities#Mondstadt)
  | [Liyue](Genshin-Impact-Abilities#Liyue)
  | [Inazuma](Genshin-Impact-Abilities#Inazuma)
