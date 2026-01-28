@@ -1,6 +1,6 @@
-### [Home page](Home)
+### • [Home page](Home)
 
-### [Making your own Rimpact addons](Making-your-own-Rimpact-addons)
+### • [Making your own Rimpact addons](Making-your-own-Rimpact-addons)
 ***
 Rimpact character packs:
 * Genshin Impact:
