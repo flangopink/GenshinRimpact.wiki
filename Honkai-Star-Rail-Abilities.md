@@ -1,27 +1,112 @@
-# Astral Express
+# <ins>Part 1 (26 characters)</ins>
+## Astral Express
+### Trailblazer (Destruction)
+### Dan Heng
+### March 7
+### Himeko
+### Welt
 
-## 🚧
+## Stellaron Hunters
+### Blade
+### Kafka
+### Firefly
+### Silver Wolf
 
-# Herta Space Station
+## Herta Space Station
+### Arlan
+### Asta
+### Herta
+### Ruan Mei
+### The Herta
 
-## 🚧
+## Jarilo-VI
+### Trailblazer (Preservation)
+### Hook
+### Luka
+### Lynx
+### Natasha
+### Pela
+### Sampo
+### Serval
+### Bronya
+### Clara
+### Gepard
+### Seele
 
-# Jarilo-VI
+# <ins>Part 2 (21 characters)</ins>
+## Xianzhou
+### Guinaifen
+### Hanya
+### Moze
+### Qingque
+### Sushang
+### Tingyun
+### Xueyi
+### Yukong
+### Bailu
+### Dan Heng: Imbibitor Lunae
+### Feixiao
+### Fu Xuan
+### Fugue
+### Huohuo
+### Jiaoqiu
+### Jing Yuan
+### Jingliu
+### Lingsha
+### Luocha
+### Yanqing
+### Yunli
 
-## 🚧
+# <ins>Part 3 (16 characters)</ins>
+## Penacony
+### Trailblazer (Harmony)
+### Gallagher
+### Misha
+### Robin
+### Sunday
 
-# Xianzhou
+## IPC
+### Aventurine
+### Jade
+### Topaz & Numby
 
-## 🚧
+## Cosmic
+### Acheron
+### Argenti
+### Black Swan
+### Boothill
+### Dr. Ratio
+### Rappa
+### Sparkle
+### The Dahlia
 
-# Penacony
+# <ins>Part 4 (16 characters)</ins>
+## Amphoreus
+### Trailblazer (Remembrance)
+### Aglaea
+### Anaxa
+### Castorice
+### Cerydra
+### Cipher
+### Cyrene
+### Dan Heng: Permansor Terrae
+### Evernight
+### Hyacine
+### Hysilens
+### Mydei
+### Phainon
+### Tribbie
 
-## 🚧
+## Collaboration
+### Archer
+### Saber
 
-# Amphoreus
-
-## 🚧
-
-# Planarcadia
-
-## 🚧
+# <ins>Part 5 (?? characters)</ins>
+## Planarcadia
+### Sparxie
+### Yao Guang
+### Evanescia
+### Nihilux
+### Blade SP
+### Silver Wolf SP
+### 🚧
