@@ -1,8 +1,8 @@
 ###   •   [Home page](Home)
 ###   •   [Making your own Rimpact addons](Making-your-own-Rimpact-addons)
 ***
-Rimpact character packs:
-* Genshin Impact:
+### **Rimpact character packs:**
+* **[Genshin Impact](Genshin-Impact-Abilities)**
     * [Mondstadt](Genshin-Impact-Abilities#Mondstadt)
    •   [Liyue](Genshin-Impact-Abilities#Liyue)
    •   [Inazuma](Genshin-Impact-Abilities#Inazuma)
@@ -12,7 +12,7 @@ Rimpact character packs:
    •   [Nod-Krai](Genshin-Impact-Abilities#Nod-Krai)
    •   [Snezhnaya](Genshin-Impact-Abilities#Snezhnaya)
 
-* [Honkai: Star Rail](Honkai-Star-Rail-Abilities)
+* **[Honkai: Star Rail](Honkai-Star-Rail-Abilities)**
     * [Part 1](Honkai-Star-Rail-Abilities#Part-1)
    :   [Astral Express](Honkai-Star-Rail-Abilities#Astral-Express)
    •   [Stellaron Hunters](Honkai-Star-Rail-Abilities#Stellaron-Hunters)
