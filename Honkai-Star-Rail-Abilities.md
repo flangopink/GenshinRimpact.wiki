@@ -1,4 +1,4 @@
-# <ins>Part 1 (26 characters)</ins>
+# <a id="part-1"/> <ins>Part 1 (26 characters)</ins>
 ## Astral Express
 ### Trailblazer (Destruction)
 ### Dan Heng
@@ -33,7 +33,7 @@
 ### Gepard
 ### Seele
 
-# <ins>Part 2 (21 characters)</ins>
+# <a id="part-2"/> <ins>Part 2 (21 characters)</ins>
 ## Xianzhou
 ### Guinaifen
 ### Hanya
@@ -57,7 +57,7 @@
 ### Yanqing
 ### Yunli
 
-# <ins>Part 3 (16 characters)</ins>
+# <a id="part-3"/> <ins>Part 3 (16 characters)</ins>
 ## Penacony
 ### Trailblazer (Harmony)
 ### Gallagher
@@ -80,7 +80,7 @@
 ### Sparkle
 ### The Dahlia
 
-# <ins>Part 4 (16 characters)</ins>
+# <a id="part-4"/> <ins>Part 4 (16 characters)</ins>
 ## Amphoreus
 ### Trailblazer (Remembrance)
 ### Aglaea
@@ -97,11 +97,11 @@
 ### Phainon
 ### Tribbie
 
-## Collaboration
+## Fate Collaboration
 ### Archer
 ### Saber
 
-# <ins>Part 5 (?? characters)</ins>
+# <a id="part-5"/> <ins>Part 5 (?? characters)</ins>
 ## Planarcadia
 ### Sparxie
 ### Yao Guang
