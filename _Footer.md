@@ -11,15 +11,26 @@ Rimpact character packs:
    •   [Natlan](Genshin-Impact-Abilities#Natlan)
    •   [Nod-Krai](Genshin-Impact-Abilities#Nod-Krai)
    •   [Snezhnaya](Genshin-Impact-Abilities#Snezhnaya)
-   •
 
-* Honkai Star Rail:
-    * [Astral Express](Honkai-Star-Rail-Abilities#Astral-Express)
+* [Honkai: Star Rail](Honkai-Star-Rail-Abilities)
+    * [Part 1](Honkai-Star-Rail-Abilities#Part-1)
+   :   [Astral Express](Honkai-Star-Rail-Abilities#Astral-Express)
+   •   [Stellaron Hunters](Honkai-Star-Rail-Abilities#Stellaron-Hunters)
    •   [Herta Space Station](Honkai-Star-Rail-Abilities#Herta-Space-Station)
    •   [Jarilo-VI](Honkai-Star-Rail-Abilities#Jarilo-VI)
-   •   [Xianzhou](Honkai-Star-Rail-Abilities#Xianzhou)
-   •   [Penacony](Honkai-Star-Rail-Abilities#Penacony)
-   •   [Amphoreus](Honkai-Star-Rail-Abilities#Amphoreus)
-   •   [Planarcadia](Honkai-Star-Rail-Abilities#Planarcadia)
-   •
+
+    * [Part 2](Honkai-Star-Rail-Abilities#Part-2)
+   :   [Xianzhou](Honkai-Star-Rail-Abilities#Xianzhou)
+
+    * [Part 3](Honkai-Star-Rail-Abilities#Part-3)
+   :   [Penacony](Honkai-Star-Rail-Abilities#Penacony)
+   •   [IPC](Honkai-Star-Rail-Abilities#IPC)
+   •   [Cosmic](Honkai-Star-Rail-Abilities#Cosmic)
+
+    * [Part 4](Honkai-Star-Rail-Abilities#Part-4)
+   :   [Amphoreus](Honkai-Star-Rail-Abilities#Amphoreus)
+   •   [Fate Collaboration](Honkai-Star-Rail-Abilities#Fate-Collaboration)
+
+    * [Part 5](Honkai-Star-Rail-Abilities#Part-5)
+   :   [Planarcadia](Honkai-Star-Rail-Abilities#Planarcadia)
 ***
