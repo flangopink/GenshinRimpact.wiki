@@ -1,8 +1,19 @@
 # Mondstadt
 ## Traveler (Anemo)
 ### 🚧
-## Amber
-### 🚧
+
+## Amber 🚧
+**Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
+<br/> **Class:** Ranged, Support
+### Abilities:
+**\<Explosive Puppet>**
+<br/>Spawn a decoy at selected location. ${\color{red}{\textsf{Pyro}}}$ explosion when destroyed or when the timer expires.
+<br/>🖼️
+
+**\<Fiery Rain>**
+<br/>Rains down ${\color{red}{\textsf{Pyro}}}$ arrows in an AoE at selected location.
+<br/>🖼️
+
 ## Barbara
 ### 🚧
 ## Bennett
@@ -14,6 +25,8 @@
 ## Jean
 ### 🚧
 ## Kaeya
+**Element:** ❄️ Cryo ❄️
+<br/> **Class:** Ranged, Support
 ### 🚧
 ## Klee
 ### 🚧
