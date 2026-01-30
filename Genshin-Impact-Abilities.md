@@ -1,7 +1,7 @@
 # Mondstadt
 ## Traveler (Anemo) 🚧
 **Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
-<br/> **Class:** Ranged
+<br/> **Class:** Damage/Support
 ### Abilities:
 **\<Palm Vortex>**
 <br/>Pull pawns in AoE range towards caster then push them away dealing ${\color{#0fd}{\textsf{Anemo}}}$ damage.
@@ -14,10 +14,11 @@
 
 ## Amber 🚧
 **Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
-<br/> **Class:** Ranged, Support
+<br/> **Class:** Damage/Support
 ### Abilities:
 **\<Explosive Puppet>**
-<br/>Spawn a decoy at selected location. ${\color{red}{\textsf{Pyro}}}$ explosion when destroyed or when the timer expires.
+<br/>Deploy a [decoy](#Technical-stuff-for-nerds#decoy) at selected location.
+<br/>${\color{red}{\textsf{Pyro}}}$ explosion when destroyed or when the timer expires.
 <br/>🖼️
 
 **\<Fiery Rain>**
@@ -26,7 +27,7 @@
 
 ## Barbara 🚧
 **Element:** 💧 ${\color{#77f}{\textsf{Hydro}}}$ 💧
-<br/> **Class:** Ranged, Support
+<br/> **Class:** Healer
 ### Abilities:
 **\<Let the Show Begin>**
 <br/>Heal target pawn over time.
@@ -41,48 +42,150 @@
 <br/>AoE ${\color{#77f}{\textsf{Hydro}}}$ damage charged attack.
 <br/>🖼️
 
-## Bennett
-### 🚧
-## Diluc
-### 🚧
-## Fischl
-### 🚧
-## Jean
-### 🚧
-## Kaeya
-**Element:** ❄️ Cryo ❄️
-<br/> **Class:** Ranged, Support
-### 🚧
-## Klee
-### 🚧
-## Lisa
-### 🚧
-## Mona
-### 🚧
-## Noelle
-### 🚧
-## Razor
-### 🚧
-## Sucrose
-### 🚧
-## Venti
-### 🚧
-## Diona
-### 🚧
-## Albedo
-### 🚧
-## Rosaria
-### 🚧
-## Eula
-### 🚧
-## Mika
-### 🚧
-## Dahlia
-### 🚧
-## Skirk
-### 🚧
-## 🚧
-### 🚧
+## Bennett 🚧
+**Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
+<br/> **Class:** Support/Healer
+### Abilities:
+**\<Passion Overload>**
+<br/>Melee ${\color{red}{\textsf{Pyro}}}$ attack with small AoE.
+<br/>🖼️
+
+**\<Fantastic Voyage>**
+<br/>Heal (≤ ${\color{#F00}{\textsf{XX}}}$% HP) or buff damage (> ${\color{#F00}{\textsf{XX}}}$% HP) of allies and apply ${\color{red}{\textsf{Pyro}}}$ [infusion](#Technical-stuff-for-nerds#elemental-infusion "Elemental infusion") in range.
+<br/>Deal ${\color{red}{\textsf{Pyro}}}$ AoE damage once.
+<br/>🖼️
+
+## Diluc 🚧
+**Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
+<br/> **Class:** Damage
+### Abilities:
+**\<Searing Onslaught>**
+<br/>Melee ${\color{red}{\textsf{Pyro}}}$ attack with small AoE.
+<br/>Can cast 3 times before initiating cooldown. The timer starts after the first attack.
+<br/>🖼️
+
+**\<Dawn>**
+<br/>Launch a phoenix projectile in target direction that deals ${\color{red}{\textsf{Pyro}}}$ damage and explodes after reaching its range limit.
+<br/>Apply ${\color{red}{\textsf{Pyro}}}$ [infusion](#Technical-stuff-for-nerds#elemental-infusion "Elemental infusion") to caster.
+<br/>🖼️
+
+## Fischl 🚧
+**Element:** 😈 ${\color{purple}{\textsf{Electro}}}$ 😈
+<br/> **Class:** Damage
+### Abilities:
+**\<Nightrider>**
+<br/>Spawn Oz turret at target location that shoots ${\color{purple}{\textsf{Electro}}}$ projectiles in range.
+<br/>Targets that have been hit by the owner additionally get struck by ${\color{purple}{\textsf{Electro}}}$ lightning.
+<br/>🖼️
+
+**\<Midnight Phantasmagoria>**
+<br/>Caster takes form of Oz, increasing movement speed and dealing ${\color{purple}{\textsf{Electro}}}$ damage to nearby enemies.
+<br/>Spawn Oz turret when the ability duration ends. Replaces existing Oz turret.
+<br/>This ability can be cancelled early.
+<br/>🖼️
+
+## Jean 🚧
+**Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
+<br/> **Class:** Support/Healer
+### Abilities:
+**\
+
+## Kaeya 🚧
+**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Klee 🚧
+**Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Lisa 🚧
+**Element:** 😈 ${\color{purple}{\textsf{Electro}}}$ 😈
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Mona 🚧
+**Element:** 💧 ${\color{#77f}{\textsf{Hydro}}}$ 💧
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Noelle 🚧
+**Element:** 🌕 ${\color{gold}{\textsf{Geo}}}$ 🌕
+<br/> **Class:** Shielder/Damage
+### Abilities:
+**\
+
+## Razor 🚧
+**Element:** 😈 ${\color{purple}{\textsf{Electro}}}$ 😈
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Sucrose 🚧
+**Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
+<br/> **Class:** Support/Damage
+### Abilities:
+**\
+
+## Venti 🚧
+**Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Diona 🚧
+**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
+<br/> **Class:** Healer/Shielder
+### Abilities:
+**\
+
+## Albedo 🚧
+**Element:** 🌕 ${\color{gold}{\textsf{Geo}}}$ 🌕
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Rosaria 🚧
+**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Eula 🚧
+**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Mika 🚧
+**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
+<br/> **Class:** Support
+### Abilities:
+**\
+
+## Dahlia 🚧
+**Element:** 💧 ${\color{#77f}{\textsf{Hydro}}}$ 💧
+<br/> **Class:** Support/Shielder
+### Abilities:
+**\
+
+## Aloy 🚧
+**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
+<br/> **Class:** Damage
+### Abilities:
+**\
+
+## Skirk 🚧
+**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
+<br/> **Class:** Damage
+### Abilities:
+**\
+
 
 # Liyue
 
