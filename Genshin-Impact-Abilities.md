@@ -1,6 +1,16 @@
 # Mondstadt
-## Traveler (Anemo)
-### 🚧
+## Traveler (Anemo) 🚧
+**Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
+<br/> **Class:** Ranged
+### Abilities:
+**\<Palm Vortex>**
+<br/>Pull pawns in AoE range towards caster then push them away dealing ${\color{#0fd}{\textsf{Anemo}}}$ damage.
+<br/>🖼️
+
+**\<Gust Surge>**
+<br/>Summon a tornado that moves in target direction. Pull pawns in range and deal ${\color{#0fd}{\textsf{Anemo}}}$ damage.
+<br/>Can change its element if comes into contact with one.
+<br/>🖼️
 
 ## Amber 🚧
 **Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
@@ -11,11 +21,26 @@
 <br/>🖼️
 
 **\<Fiery Rain>**
-<br/>Rains down ${\color{red}{\textsf{Pyro}}}$ arrows in an AoE at selected location.
+<br/>Rain down ${\color{red}{\textsf{Pyro}}}$ arrows in an AoE at selected location.
 <br/>🖼️
 
-## Barbara
-### 🚧
+## Barbara 🚧
+**Element:** 💧 ${\color{#77f}{\textsf{Hydro}}}$ 💧
+<br/> **Class:** Ranged, Support
+### Abilities:
+**\<Let the Show Begin>**
+<br/>Heal target pawn over time.
+<br/>Small ${\color{#77f}{\textsf{Hydro}}}$ aura around target pawn, applying wet to it and nearby pawns.
+<br/>🖼️
+
+**\<Shining Miracle>**
+<br/>Heal allies in range around caster.
+<br/>🖼️
+
+**\<Whisper of Water>**
+<br/>AoE ${\color{#77f}{\textsf{Hydro}}}$ damage charged attack.
+<br/>🖼️
+
 ## Bennett
 ### 🚧
 ## Diluc
