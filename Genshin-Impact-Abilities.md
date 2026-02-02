@@ -4,115 +4,182 @@
 <br/> **Class:** Damage/Support
 ### Abilities:
 **\<Palm Vortex>**
-<br/>Pull pawns in AoE range towards caster then push them away dealing ${\color{#0fd}{\textsf{Anemo}}}$ damage.
-<br/>🖼️
+* Pull pawns in AoE range towards caster then push them away dealing ${\color{#0fd}{\textsf{Anemo}}}$ damage.
+
+🖼️
 
 **\<Gust Surge>**
-<br/>Summon a tornado that moves in target direction. Pull pawns in range and deal ${\color{#0fd}{\textsf{Anemo}}}$ damage.
-<br/>Can change its element if comes into contact with one.
-<br/>🖼️
+* Summon a tornado that moves in target direction. Pull pawns in range and deal ${\color{#0fd}{\textsf{Anemo}}}$ damage.
+* Can change its element if comes into contact with one.
+
+🖼️
 
 ## Amber 🚧
 **Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
 <br/> **Class:** Damage/Support
 ### Abilities:
 **\<Explosive Puppet>**
-<br/>Deploy a [decoy](#Technical-stuff-for-nerds#decoy) at selected location.
-<br/>${\color{red}{\textsf{Pyro}}}$ explosion when destroyed or when the timer expires.
-<br/>🖼️
+* Deploy a [decoy](#Technical-stuff-for-nerds#decoy) at selected location.
+* ${\color{red}{\textsf{Pyro}}}$ explosion when destroyed or when the timer expires.
+
+🖼️
 
 **\<Fiery Rain>**
-<br/>Rain down ${\color{red}{\textsf{Pyro}}}$ arrows in an AoE at selected location.
-<br/>🖼️
+* Rain down ${\color{red}{\textsf{Pyro}}}$ arrows in an AoE at selected location.
+
+🖼️
 
 ## Barbara 🚧
 **Element:** 💧 ${\color{#77f}{\textsf{Hydro}}}$ 💧
 <br/> **Class:** Healer
 ### Abilities:
 **\<Let the Show Begin>**
-<br/>Heal target pawn over time.
-<br/>Small ${\color{#77f}{\textsf{Hydro}}}$ aura around target pawn, applying wet to it and nearby pawns.
-<br/>🖼️
+* Heal target pawn over time.
+* Small ${\color{#77f}{\textsf{Hydro}}}$ aura around target pawn, applying wet to it and nearby pawns.
+
+🖼️
 
 **\<Shining Miracle>**
-<br/>Heal allies in range around caster.
-<br/>🖼️
+* Heal allies in range around caster.
+
+🖼️
 
 **\<Whisper of Water>**
-<br/>AoE ${\color{#77f}{\textsf{Hydro}}}$ damage charged attack.
-<br/>🖼️
+* AoE ${\color{#77f}{\textsf{Hydro}}}$ damage charged attack.
+
+🖼️
 
 ## Bennett 🚧
 **Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
 <br/> **Class:** Support/Healer
 ### Abilities:
 **\<Passion Overload>**
-<br/>Melee ${\color{red}{\textsf{Pyro}}}$ attack with small AoE.
-<br/>🖼️
+* Melee ${\color{red}{\textsf{Pyro}}}$ attack with small AoE.
+
+🖼️
 
 **\<Fantastic Voyage>**
-<br/>Heal (≤ ${\color{#F00}{\textsf{XX}}}$% HP) or buff damage (> ${\color{#F00}{\textsf{XX}}}$% HP) of allies and apply ${\color{red}{\textsf{Pyro}}}$ [infusion](#Technical-stuff-for-nerds#elemental-infusion "Elemental infusion") in range.
-<br/>Deal ${\color{red}{\textsf{Pyro}}}$ AoE damage once.
-<br/>🖼️
+* Heal (≤ ${\color{#F00}{\textsf{XX}}}$% HP) or buff damage (> ${\color{#F00}{\textsf{XX}}}$% HP) of allies and apply ${\color{red}{\textsf{Pyro}}}$ [infusion](#Technical-stuff-for-nerds#elemental-infusion "Elemental infusion") in range.
+* Deal ${\color{red}{\textsf{Pyro}}}$ AoE damage once.
+
+🖼️
 
 ## Diluc 🚧
 **Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
 <br/> **Class:** Damage
 ### Abilities:
 **\<Searing Onslaught>**
-<br/>Melee ${\color{red}{\textsf{Pyro}}}$ attack with small AoE.
-<br/>Can cast 3 times before initiating cooldown. The timer starts after the first attack.
-<br/>🖼️
+* Melee ${\color{red}{\textsf{Pyro}}}$ attack with small AoE.
+* Can cast 3 times before initiating cooldown. The timer starts after the first attack.
+
+🖼️
 
 **\<Dawn>**
-<br/>Launch a phoenix projectile in target direction that deals ${\color{red}{\textsf{Pyro}}}$ damage and explodes after reaching its range limit.
-<br/>Apply ${\color{red}{\textsf{Pyro}}}$ [infusion](#Technical-stuff-for-nerds#elemental-infusion "Elemental infusion") to caster.
-<br/>🖼️
+* Launch a phoenix projectile in target direction that deals ${\color{red}{\textsf{Pyro}}}$ damage and explodes after reaching its range limit.
+* Apply ${\color{red}{\textsf{Pyro}}}$ [infusion](#Technical-stuff-for-nerds#elemental-infusion "Elemental infusion") to caster.
+
+🖼️
 
 ## Fischl 🚧
 **Element:** 😈 ${\color{purple}{\textsf{Electro}}}$ 😈
 <br/> **Class:** Damage
 ### Abilities:
 **\<Nightrider>**
-<br/>Spawn Oz turret at target location that shoots ${\color{purple}{\textsf{Electro}}}$ projectiles in range.
-<br/>Targets that have been hit by the owner additionally get struck by ${\color{purple}{\textsf{Electro}}}$ lightning.
-<br/>🖼️
+* Spawn Oz turret at target location that shoots ${\color{purple}{\textsf{Electro}}}$ projectiles in range.
+* Targets that have been hit by the owner additionally get struck by ${\color{purple}{\textsf{Electro}}}$ lightning.
+
+🖼️
 
 **\<Midnight Phantasmagoria>**
-<br/>Caster takes form of Oz, increasing movement speed and dealing ${\color{purple}{\textsf{Electro}}}$ damage to nearby enemies.
-<br/>Spawn Oz turret when the ability duration ends. Replaces existing Oz turret.
-<br/>This ability can be cancelled early.
-<br/>🖼️
+* Caster takes form of Oz, increasing movement speed and dealing ${\color{purple}{\textsf{Electro}}}$ damage to nearby enemies.
+* Spawn Oz turret when the ability duration ends. Replaces existing Oz turret.
+* This ability can be cancelled early.
+
+🖼️
 
 ## Jean 🚧
 **Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
 <br/> **Class:** Support/Healer
 ### Abilities:
-**\
+**\<Gale Blade>**
+* Knockback pawns in range of attack and stun them, dealing ${\color{#0fd}{\textsf{Anemo}}}$ damage.
+
+🖼️
+
+**\<Whirlwind>**
+* Pull pawns in range of attack and stun them, dealing ${\color{#0fd}{\textsf{Anemo}}}$ damage.
+
+🖼️
+
+**\<Dandelion Breeze>**
+* Deal ${\color{#0fd}{\textsf{Anemo}}}$ damage around caster and knockback pawns.
+* Heal allies in range and apply ${\color{#0fd}{\textsf{Anemo}}}$ status on them.
+
+🖼️
+
 
 ## Kaeya 🚧
 **Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Frostgnaw>**
+* Deal ${\color{lightblue}{\textsf{Cryo}}}$ damage in a cone AoE.
+
+🖼️
+
+**\<Glacial Waltz>**
+* Summon 3 icicles that revolve around caster and deal ${\color{lightblue}{\textsf{Cryo}}}$ damage to nearby pawns.
+
+🖼️
 
 ## Klee 🚧
 **Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Jumpy Dumpty>**
+* Throw a big ${\color{red}{\textsf{Pyro}}}$ bomb that explodes into multiple smaller ${\color{red}{\textsf{Pyro}}}$ bombs.
+
+🖼️
+
+**\<Sparks 'n' Splash>**
+* Attach a ${\color{red}{\textsf{Pyro}}}$ turret on caster for the duration of this effect.
+
+🖼️
+
+**\<Kaboom!>**
+* Cast a small explosive fireball at target location, dealing ${\color{red}{\textsf{Pyro}}}$ damage.
+
+🖼️
 
 ## Lisa 🚧
 **Element:** 😈 ${\color{purple}{\textsf{Electro}}}$ 😈
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Lightning Orb>**
+* Cast a homing orb towards the target, dealing ${\color{purple}{\textsf{Electro}}}$ damage in a small AoE on hit.
+
+**\<Violet Arc>**
+* Charge an ${\color{purple}{\textsf{Electro}}}$ attack that hits everyone in range and stuns affected pawns.
+
+**\<Lightning Rose>**
+* Spawn an ${\color{purple}{\textsf{Electro}}}$ turret at caster's location.
+* When this turret hits a pawn, damage taken by that pawn is amplified.
 
 ## Mona 🚧
 **Element:** 💧 ${\color{#77f}{\textsf{Hydro}}}$ 💧
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Mirror Reflection>**
+* Spawn a decoy at nearby location that deals Hydro damage around itself every second.
+* Hydro explosion when timer expires.
+
+**\<Stellaris Phantasm>**
+* Stun all enemies in range until they take damage or until timer runs out.
+* Amplify damage taken of affected pawns.
+
+**\<Illusory Torrent>**
+* Become [invisible](https://www.youtube.com/watch?v=SMCd5zrsFpE) (with visual water trails) and increase movement speed.
+
 
 ## Noelle 🚧
 **Element:** 🌕 ${\color{gold}{\textsf{Geo}}}$ 🌕
