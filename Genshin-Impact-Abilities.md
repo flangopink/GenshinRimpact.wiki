@@ -158,12 +158,18 @@
 **\<Lightning Orb>**
 * Cast a homing orb towards the target, dealing ${\color{purple}{\textsf{Electro}}}$ damage in a small AoE on hit.
 
+🖼️
+
 **\<Violet Arc>**
 * Charge an ${\color{purple}{\textsf{Electro}}}$ attack that hits everyone in range and stuns affected pawns.
+
+🖼️
 
 **\<Lightning Rose>**
 * Spawn an ${\color{purple}{\textsf{Electro}}}$ turret at caster's location.
 * When this turret hits a pawn, damage taken by that pawn is amplified.
+
+🖼️
 
 ## Mona 🚧
 **Element:** 💧 ${\color{#77f}{\textsf{Hydro}}}$ 💧
@@ -173,25 +179,42 @@
 * Spawn a decoy at nearby location that deals Hydro damage around itself every second.
 * Hydro explosion when timer expires.
 
+🖼️
+
 **\<Stellaris Phantasm>**
 * Stun all enemies in range until they take damage or until timer runs out.
 * Amplify damage taken of affected pawns.
 
+🖼️
+
 **\<Illusory Torrent>**
 * Become [invisible](https://www.youtube.com/watch?v=SMCd5zrsFpE) (with visual water trails) and increase movement speed.
 
+🖼️
 
 ## Noelle 🚧
 **Element:** 🌕 ${\color{gold}{\textsf{Geo}}}$ 🌕
 <br/> **Class:** Shielder/Damage
 ### Abilities:
-**\
+**\<Breastplate>**
+* Heal and give a shield to target pawn.
+* Deal ${\color{gold}{\textsf{Geo}}}$ damage in small AoE around target.
+
+🖼️
+
+**\<Sweeping Time>**
+* Melee ${\color{gold}{\textsf{Geo}}}$ attack with large AoE
+* Can cast 4 times before initiating cooldown. The timer starts after the first attack.
+
+🖼️
 
 ## Razor 🚧
 **Element:** 😈 ${\color{purple}{\textsf{Electro}}}$ 😈
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Claw>**
+* Melee attack with small AoE, dealing ${\color{purple}{\textsf{Electro}}}$ damage.
+* Gives 1 *Thunder* stack.
 
 ## Sucrose 🚧
 **Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
