@@ -81,7 +81,7 @@
 ### Sparkle
 ### The Dahlia
 
-# <a id="part-4"/> <ins>Part 4 (16 characters)</ins>
+# <a id="part-4"/> <ins>Part 4 (14 characters)</ins>
 ## Amphoreus
 ### Trailblazer (Remembrance)
 ### Aglaea
@@ -98,10 +98,6 @@
 ### Phainon
 ### Tribbie
 
-## Fate Collaboration
-### Archer
-### Saber
-
 # <a id="part-5"/> <ins>Part 5 (?? characters)</ins>
 ## Planarcadia
 ### Trailblazer (Elation)
@@ -112,4 +108,9 @@
 ### Silver Wolf LV.999
 ### Nihilux
 ### Blade SP
+### 🚧
+
+# <a id="collab"/> <ins>Collaboration (2 characters)</ins>
+### Archer
+### Saber
 ### 🚧
