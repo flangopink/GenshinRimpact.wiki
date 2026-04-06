@@ -28,9 +28,9 @@
         * [Cosmic](Honkai-Star-Rail-Abilities#Cosmic)
     * [Part 4](Honkai-Star-Rail-Abilities#Part-4)
         * [Amphoreus](Honkai-Star-Rail-Abilities#Amphoreus)
-        * [Fate Collaboration](Honkai-Star-Rail-Abilities#Fate-Collaboration)
     * [Part 5](Honkai-Star-Rail-Abilities#Part-5)
         * [Planarcadia](Honkai-Star-Rail-Abilities#Planarcadia)
+    * [Collaboration](Honkai-Star-Rail-Abilities#Collaboration)
 
 # Other
 
