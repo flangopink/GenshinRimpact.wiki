@@ -30,7 +30,7 @@
         * [Amphoreus](Honkai-Star-Rail-Abilities#Amphoreus)
     * [Part 5](Honkai-Star-Rail-Abilities#Part-5)
         * [Planarcadia](Honkai-Star-Rail-Abilities#Planarcadia)
-    * [Collaboration](Honkai-Star-Rail-Abilities#Collaboration)
+    * [Collaboration](Honkai-Star-Rail-Abilities#Collab)
 
 # Other
 
