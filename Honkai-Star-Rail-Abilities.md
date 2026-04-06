@@ -2,7 +2,7 @@
 ## Astral Express
 ### Trailblazer (Destruction)
 ### Dan Heng
-### March 7
+### March 7 (Preservation)
 ### Himeko
 ### Welt
 
@@ -33,8 +33,9 @@
 ### Gepard
 ### Seele
 
-# <a id="part-2"/> <ins>Part 2 (21 characters)</ins>
+# <a id="part-2"/> <ins>Part 2 (22 characters)</ins>
 ## Xianzhou
+### March 7 (The Hunt)
 ### Guinaifen
 ### Hanya
 ### Moze
@@ -103,10 +104,12 @@
 
 # <a id="part-5"/> <ins>Part 5 (?? characters)</ins>
 ## Planarcadia
-### Sparxie
+### Trailblazer (Elation)
 ### Yao Guang
+### Sparxie
+### Ashveil
 ### Evanescia
+### Silver Wolf LV.999
 ### Nihilux
 ### Blade SP
-### Silver Wolf SP
 ### 🚧
