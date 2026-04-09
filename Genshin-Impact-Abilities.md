@@ -176,8 +176,8 @@
 <br/> **Class:** Damage
 ### Abilities:
 **\<Mirror Reflection>**
-* Spawn a decoy at nearby location that deals Hydro damage around itself every second.
-* Hydro explosion when timer expires.
+* Spawn a decoy at nearby location that deals ${\color{#77f}{\textsf{Hydro}}}$ damage around itself every second.
+* ${\color{#77f}{\textsf{Hydro}}}$ explosion when timer expires.
 
 🖼️
 
@@ -216,71 +216,212 @@
 * Melee attack with small AoE, dealing ${\color{purple}{\textsf{Electro}}}$ damage.
 * Gives 1 *Thunder* stack.
 
+🖼️
+
+**\<Lightning Fang>**
+- Attacks deal additional ${\color{purple}{\textsf{Electro}}}$ damage for the duration
+- Increased attack speed
+- Immunity to Electro-Charged effect
+
+🖼️
+
+**\<Thunder>**
+- AoE ${\color{purple}{\textsf{Electro}}}$ attack around caster
+- Each stack consumed increases area and damage
+
+🖼️
+
 ## Sucrose 🚧
 **Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
 <br/> **Class:** Support/Damage
 ### Abilities:
-**\
+**\<Astable Anemohypostasis Creation>**
+- Spawn a vacuum field that pulls pawns
+- Launches pawns into the air and deals ${\color{#0fd}{\textsf{Anemo}}}$ AoE damage
+(2 charges?)
+
+🖼️
+
+**\<Forbidden Creation>**
+- Spawn the same thing as E, but it does that every 2-3 secs
+- Deals ${\color{#0fd}{\textsf{Anemo}}}$ AoE damage
+- Can change element if comes into contact
+
+🖼️
 
 ## Venti 🚧
 **Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Skyward Sonnet>**
+- Launch and stun pawns in AoE. Deals ${\color{#0fd}{\textsf{Anemo}}}$ damage
+
+🖼️
+
+**\<Wind's Grand Ode>**
+- Spawn a stormeye that pulls pawns towards it
+- Deals continuous ${\color{#0fd}{\textsf{Anemo}}}$ damage
+- Can change element if comes into contact
+
+🖼️
 
 ## Diona 🚧
 **Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
 <br/> **Class:** Healer/Shielder
 ### Abilities:
-**\
+**\<Icy Paws>**
+- Shoots ${\color{lightblue}{\textsf{Cryo}}}$ paws at target
+- Applies ${\color{lightblue}{\textsf{Cryo}}}$ shields for allies in range
+
+🖼️
+
+**\<Signature Mix>**
+- Throw a healing "grenade" at target location
+- Heals allies in field range
+- Deals ${\color{lightblue}{\textsf{Cryo}}}$ damage in field range
+
+🖼️
 
 ## Albedo 🚧
 **Element:** 🌕 ${\color{gold}{\textsf{Geo}}}$ 🌕
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Solar Isotoma>**
+- Place a ${\color{gold}{\textsf{Geo}}}$ platform at target cell and deal AoE ${\color{gold}{\textsf{Geo}}}$ damage
+    - This platform can be used to launch a pawn in a few cells radius
+- Deals AoE ${\color{gold}{\textsf{Geo}}}$ damage every 2 seconds
+- Spawn *Transient Blossom* when a pawn takes damage
+
+🖼️
+
+**\<Tectonic Tide>**
+- Deals AoE ${\color{gold}{\textsf{Geo}}}$ damage around caster
+- If a Solar Isotoma is present, 7(?) ${\color{gold}{\textsf{Geo}}}$ explosions happen around it
+
+🖼️
 
 ## Rosaria 🚧
 **Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Ravaging Confession>**
+- Dash behind the target pawn, dealing ${\color{lightblue}{\textsf{Cryo}}}$ damage
+- After the dash, strike again with ${\color{lightblue}{\textsf{Cryo}}}$ damage
+
+🖼️
+
+**\<Rites of Termination>**
+- Deals ${\color{lightblue}{\textsf{Cryo}}}$ damage in small AoE around the caster
+- Spawns an Ice Lance at target location, dealing ${\color{lightblue}{\textsf{Cryo}}}$ damage in AoE
+- The Ice Lance deals AoE ${\color{lightblue}{\textsf{Cryo}}}$ damage every 2 seconds
+
+🖼️
 
 ## Eula 🚧
-**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
+**Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️, ⚔️ ${\color{lightgray}{\textsf{Physical}}}$ ⚔️
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Icetide Vortex>**
+- Deal ${\color{lightblue}{\textsf{Cryo}}}$ damage in an AoE in front of the caster
+- Gives 1 *Grimheart* stack
+
+🖼️
+
+**\<Icewhirl Brand>**
+- Consumes *Grimheart* stacks, increasing damage dealt
+- 1 *Grimheart* stack: <Icetide Vortex>, then 1 sword projectile
+- 2 *Grimheart* stacks: <Icetide Vortex>, then 2 sword projectile, then ${\color{lightgray}{\textsf{Physical}}}$ explosion 
+- Shared cooldown with <Icetide Vortex>
+
+🖼️
+
+**\<Glacial Illumination>**
+- Deals ${\color{lightblue}{\textsf{Cryo}}}$ damage in an AoE
+- Stagger resistance
+- Normal attacks give 1 stack of Lightfall Sword once every X seconds
+- Resets the cooldown of <Icetide Vortex> and <Icewhirl Brand> and gives 1 *Grimheart* stack
+- When the timer ends, causes a ${\color{lightgray}{\textsf{Physical}}}$ explosion with damage based on the amount of Lightfall Sword stacks
+
+🖼️
 
 ## Mika 🚧
 **Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
 <br/> **Class:** Support
 ### Abilities:
-**\
+**\<Starfrost Swirl>**
+- Shoots a ${\color{lightblue}{\textsf{Cryo}}}$ arrow that can bounce to 1 other enemy
+- Increases RoF and damage of nearby allies if it hits
+
+🖼️
+
+**\<Skyfeather Song>**
+- Heals allies in range
+- Gives allies an *Eagleplume* buff that heals them when hitting with normal attacks
+
+🖼️
 
 ## Dahlia 🚧
 **Element:** 💧 ${\color{#77f}{\textsf{Hydro}}}$ 💧
 <br/> **Class:** Support/Shielder
 ### Abilities:
-**\
+**\❓❓❓**
+
+## Durin 🚧
+**Element:** 🔥 ${\color{red}{\textsf{Pyro}}}$ 🔥
+<br/> **Class:** Damage
+### Abilities:
+**\❓❓❓**
+
+## Varka 🚧
+**Element:** 🍃 ${\color{#0fd}{\textsf{Anemo}}}$ 🍃
+<br/> **Class:** Damage
+### Abilities:
+**\❓❓❓**
 
 ## Aloy 🚧
 **Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\<Frozen Wilds>**
+- Throw freeze bomb at target location dealing AoE ${\color{lightblue}{\textsf{Cryo}}}$ damage
+- Splits into 6 mines, small AoE ${\color{lightblue}{\textsf{Cryo}}}$ damage
+- Each hit mine gives 1 *Coil* stack
+    - 4 *Coil* stacks grant ${\color{lightblue}{\textsf{Cryo}}}$ infusion
+    - Can't gain *Coil* stacks during infusion
+
+🖼️
+
+**\<Prophecies of Dawn>**
+- Shoots an AoE ${\color{lightblue}{\textsf{Cryo}}}$ damage arrow
+
+🖼️
 
 ## Skirk 🚧
 **Element:** ❄️ ${\color{lightblue}{\textsf{Cryo}}}$ ❄️
 <br/> **Class:** Damage
 ### Abilities:
-**\
+**\❓❓❓**
 
 
 # Liyue
 
-## Traveler (Geo)
-### 🚧
+## Traveler (Geo) 🚧
+**Element:** 🌕 ${\color{gold}{\textsf{Geo}}}$ 🌕
+<br/> **Class:** Support
+### Abilities:
+**\<Starfell Sword>**
+- Spawn a rock that acts like a wall
+- Deals AoE ${\color{gold}{\textsf{Geo}}}$ damage when spawned
+- Explodes when destroyed?
+
+🖼️
+
+**\<Wake of Earth>**
+- Deal AoE ${\color{gold}{\textsf{Geo}}}$ damage with knockback
+- Spawn temporary rock walls?
+
+🖼️
+
 ## Beidou
 ### 🚧
 ## Chongyun
