@@ -113,7 +113,7 @@
 ### Robin: Summeretto
 ### 🚧
 
-# <a id="collab"/> <ins>Collaboration (4 characters)</ins>
+# <a id="collab"/> <ins>Collaborations (4 characters)</ins>
 ### Archer
 ### Saber
 ### Rin Tohsaka
