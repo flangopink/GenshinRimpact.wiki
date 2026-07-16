@@ -33,5 +33,5 @@
     * [Part 5](Honkai-Star-Rail-Abilities#Part-5)
    :   [Planarcadia](Honkai-Star-Rail-Abilities#Planarcadia)
 
-    * [Collaborations](Honkai-Star-Rail-Abilities#Collaborations)
+    * [Collaborations](Honkai-Star-Rail-Abilities#Collab)
 ***
