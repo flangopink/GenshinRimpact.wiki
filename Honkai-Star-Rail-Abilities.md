@@ -106,11 +106,16 @@
 ### Ashveil
 ### Evanescia
 ### Silver Wolf LV.999
+### Mortenax Blade
+### Himeko: Nova
 ### Nihilux
-### Blade SP
+### Aventurine: Waveflair
+### Robin: Summeretto
 ### 🚧
 
-# <a id="collab"/> <ins>Collaboration (2 characters)</ins>
+# <a id="collab"/> <ins>Collaboration (4 characters)</ins>
 ### Archer
 ### Saber
+### Rin Tohsaka
+### Gilgamesh
 ### 🚧
